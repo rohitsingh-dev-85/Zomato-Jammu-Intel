@@ -1,26 +1,25 @@
-# 📊 Zomato Market Intelligence System
-**A robust automated data pipeline for large-scale market analysis and restaurant intelligence.**
+# Zomato Market Intelligence Pipeline
 
-## 🌟 Overview
-The Zomato Market Intelligence System is a professional-grade scraping and data processing pipeline designed to extract regional market data. It transforms raw web data into structured business intelligence, enabling data-driven decision-making for the food and beverage industry.
+Python data extraction and cleaning pipeline for collecting regional restaurant listings, ratings, and pricing data into a structured SQLite database for analysis.
 
-## 🚀 Key Features
-- **Scalable Data Extraction:** Handles large-scale scraping of restaurant metadata, ratings, and menu pricing.
-- **Automated Data Cleaning:** Built-in pipelines to handle missing values and normalize data for analysis.
-- **Regional Focus:** Specifically optimized for regional markets (e.g., Jammu), providing deep-dive insights where standard datasets often fail.
-- **Enterprise Structure:** Includes logging, configuration management, and database integration for reliable long-term operations.
+## Tech Stack
 
-## 🛠 Tech Stack
-- **Language:** Python
-- **Libraries:** BeautifulSoup4, Selenium, Pandas
-- **Storage:** SQLite / CSV
-- **Utilities:** Logging, Config-based architecture
+- Python
+- BeautifulSoup4, Selenium
+- Pandas, SQLite
 
-## 📂 System Design
-- `/scraper`: Core extraction logic.
-- `/database`: Storage management and SQL schemas.
-- `/logs`: Execution tracking for debugging and reliability.
-- `/config.py`: Centralized settings for easy scaling.
+## Structure
 
----
-*Developed by Sumit Singh | AI Automation & Solutions Architect*
+- `zomato-jammu-scraper/scraper/` — Page extraction and parsing scripts
+- `zomato-jammu-scraper/database/` — SQLite schema and persistence helpers
+- `zomato-jammu-scraper/config.py` — Target URLs and runtime settings
+- `zomato-jammu-scraper/main.py` — Pipeline runner
+
+## Running Locally
+
+```bash
+git clone https://github.com/rohitsingh-dev-85/Zomato-Jammu-Intel.git
+cd Zomato-Jammu-Intel/zomato-jammu-scraper
+pip install -r requirements.txt
+python main.py
+```
